@@ -1,0 +1,55 @@
+.app-container {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background-color: #030816;
+}
+
+/* Star background */
+.app-container::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, rgba(255, 255, 255, 0.5) 1px, transparent 0),
+    radial-gradient(1px 1px at 30% 40%, rgba(255, 255, 255, 0.8) 1px, transparent 0),
+    radial-gradient(2px 2px at 80% 10%, rgba(255, 255, 255, 0.3) 1px, transparent 0),
+    radial-gradient(1.5px 1.5px at 60% 80%, rgba(255, 255, 255, 0.6) 1px, transparent 0),
+    radial-gradient(1px 1px at 90% 50%, rgba(255, 255, 255, 0.5) 1px, transparent 0);
+  background-size: 300px 300px;
+  background-repeat: repeat;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Official Mintlify Asset Background */
+.app-container::after {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: 0;
+  right: 0;
+  height: 130vh;
+  background-image: url('https://www.mintlify.com/hero/bg-dark.webp');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 1;
+}
+
+main {
+  position: relative;
+  z-index: 2;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}

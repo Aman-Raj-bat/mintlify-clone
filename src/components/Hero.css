@@ -1,0 +1,121 @@
+.hero {
+    padding-top: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: visible;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.25rem 0.75rem 0.25rem 0.25rem;
+    border-radius: 9999px;
+    margin-bottom: 2.5rem;
+    cursor: pointer;
+}
+
+.badge-new {
+    background-color: var(--accent-green-bright);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 9999px;
+    letter-spacing: 0.02em;
+}
+
+.badge-text {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+.badge-arrow {
+    opacity: 0.7;
+}
+
+.hero-title {
+    font-size: clamp(3.5rem, 5vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.hero-description {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    line-height: 1.6;
+}
+
+.hero-input-bar {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+    padding: 0.25rem;
+    width: 400px;
+    max-width: 100%;
+    margin-bottom: 5rem;
+}
+
+.hero-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #fff;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+.hero-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.hero-btn-start {
+    background-color: #fff;
+    color: #000;
+    border-radius: 9999px;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Dashboard Mock Graphic Image wrapper */
+.dashboard-mock-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+    position: relative;
+    /* Optional slight shadow to blend */
+    box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.hero-dashboard-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px 20px 0 0;
+}

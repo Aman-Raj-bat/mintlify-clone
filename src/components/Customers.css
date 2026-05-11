@@ -1,0 +1,31 @@
+.customers {
+    padding: 6rem 0 2rem;
+    text-align: center;
+    background-color: #000;
+    position: relative;
+    z-index: 5;
+}
+
+.logos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem 4rem;
+    align-items: center;
+    justify-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.logo-item {
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    opacity: 0.9;
+    user-select: none;
+}
+
+@media (max-width: 768px) {
+    .logos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
